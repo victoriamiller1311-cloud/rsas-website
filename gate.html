@@ -1,0 +1,21 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex, nofollow"><title>RSAS · Private preview</title>
+<style>html,body{margin:0;height:100%;background:#0b0a08;color:#f3efe6;font-family:Georgia,'Times New Roman',serif}
+main{min-height:100%;display:flex;align-items:center;justify-content:center;padding:24px;box-sizing:border-box}
+form{width:100%;max-width:360px;text-align:center}
+h1{font-weight:400;letter-spacing:.32em;font-size:28px;margin:0 0 6px}p{color:#b9ac8e;font-size:15px;margin:0 0 34px;font-style:italic}
+input{width:100%;box-sizing:border-box;padding:14px 16px;background:transparent;border:1px solid #6d5b37;color:#f3efe6;font-size:16px;text-align:center;outline:none}
+input:focus{border-color:#c9a45c}button{margin-top:16px;width:100%;padding:14px;background:#c9a45c;color:#0b0a08;border:0;font-size:15px;letter-spacing:.08em;cursor:pointer}
+#err{color:#d98b7a;font-size:14px;min-height:20px;margin-top:14px;font-style:normal}</style></head>
+<body><main><form id="f"><h1>RSAS</h1><p>Private preview</p>
+<input id="pw" type="password" autocomplete="current-password" placeholder="Password" aria-label="Password" autofocus>
+<button type="submit">Enter</button><p id="err" role="alert"></p></form></main>
+<script>
+var H="ce87e0eda48f559f66aad5653f0007599d9f06028315d45bb2db3d1d16bf96c9";
+async function sha(t){var b=await crypto.subtle.digest('SHA-256',new TextEncoder().encode(t));return [...new Uint8Array(b)].map(x=>x.toString(16).padStart(2,'0')).join('')}
+document.getElementById('f').addEventListener('submit',async function(e){e.preventDefault();
+ var h=await sha(document.getElementById('pw').value);
+ if(h===H){try{localStorage.setItem('rsas_ok',H.slice(0,16))}catch(x){}
+  var n=new URLSearchParams(location.search).get('next')||'/';if(!/^\/(?!\/)/.test(n))n='/';location.replace(n)}
+ else document.getElementById('err').textContent='That password is not right.'});
+</script></body></html>
