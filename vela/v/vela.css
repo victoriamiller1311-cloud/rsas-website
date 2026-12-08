@@ -225,3 +225,9 @@ html body main .do :is(a,.card){background:#fff!important}
 .v-intro.lit .v-intro-art{-webkit-mask:none;mask:none;opacity:0;transition:opacity 1.4s ease}
 .v-intro.gone{opacity:0;visibility:hidden;pointer-events:none}
 @media (max-width:700px){.v-intro-art{-webkit-mask-size:auto;background-size:auto 100%}.v-intro-mark{letter-spacing:.2em!important;padding-left:.2em}}
+/* one logo everywhere: the elegant serif VÉLA, spaced, with the gold brushstroke (Victoria's choice) */
+html body .mark b,html body .brand .wm,html body .site-foot .foot-wm,.v-hero-mark{font-family:var(--serif,'Cormorant Garamond',Georgia,serif)!important;font-weight:400!important;letter-spacing:.3em!important;text-transform:uppercase}
+html body .mark b,html body .brand .wm{font-size:28px!important}
+.v-bw-hero .v-hero-mark{font-size:clamp(64px,8vw,128px)!important;letter-spacing:.28em!important}
+html body .mark .v-e::before,html body .brand .v-e::before{top:-.12em!important;left:.1em!important;width:.42em!important;height:2px!important}
+.v-hero-mark .v-e::before,html body .site-foot .foot-wm .v-e::before{top:.13em!important;left:.1em!important;width:.38em!important;height:.035em!important}
