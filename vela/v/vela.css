@@ -149,3 +149,66 @@ html body .mark b,html body .brand .wm{font-weight:600!important}
 .v-hero-mark .v-e::before{top:.13em!important;left:.12em!important;width:.36em!important}
 .v-hero-txt::before{content:"";position:absolute;left:50%;top:50%;width:min(130%,900px);height:150%;transform:translate(-50%,-50%);z-index:-1;background:radial-gradient(ellipse at center,rgba(11,9,7,.78) 0%,rgba(11,9,7,.45) 45%,transparent 72%);pointer-events:none}
 @media (max-width:700px){.v-hero-lit{--rad:38vmax}}
+
+/* ===== black and white art house (8 Dec 2026, evening) ===== */
+:root{--night:#000;--wax:#fff}
+/* the wordmark: VÉLA in a bold, simple sans, letters close together */
+html body .mark b,html body .brand .wm,html body .site-foot .foot-wm,.v-hero-mark{font-family:var(--sans,'Manrope',Arial,sans-serif)!important;font-weight:800!important;letter-spacing:-.01em!important;padding-left:0!important;text-transform:uppercase}
+html body .mark b,html body .brand .wm{font-size:26px!important}
+html body .site-foot .foot-wm{font-size:clamp(48px,6vw,84px)!important}
+/* black bar */
+html body .head,html body .head.solid,html body .head.open,html body header.site-head,html body header.site-head[class]{background:#000!important;border-image:none!important;border-bottom:1px solid #1e1e1e!important}
+/* home: black room, words on the left, the painting lit by the candle on the right */
+.v-bw-hero{background:#000!important;min-height:100svh;display:flex;align-items:center;padding:110px 0 60px!important}
+.v-bw-in{display:grid;grid-template-columns:minmax(0,.85fr) minmax(0,1.35fr);gap:clamp(30px,5vw,80px);align-items:center;width:100%}
+.v-bw-hero .v-hero-txt{text-align:left;color:#fff;text-shadow:none;pointer-events:auto}
+.v-bw-hero .v-hero-txt::before{display:none}
+.v-bw-hero .v-hero-mark{font-size:clamp(72px,9vw,150px)!important;line-height:.9;color:#fff}
+.v-bw-hero .v-hero-sub2{margin:.6em 0 0;font:600 13px/1 var(--sans,'Manrope',sans-serif);letter-spacing:.42em;color:#fff;opacity:.85}
+.v-bw-hero .v-h1{margin:1.3em 0 .5em;font:italic 300 clamp(28px,2.8vw,42px)/1.15 var(--serif,'Cormorant Garamond',serif);color:#fff}
+.v-bw-hero .v-h1 em{color:var(--gold-l);background:none;-webkit-background-clip:initial;background-clip:initial}
+.v-bw-hero .v-sub{margin:0 0 30px;max-width:30em;color:#bdbdbd;font-size:16px;text-align:left}
+.v-bw-hero .hs-btns{display:flex;gap:26px;align-items:center;justify-content:flex-start;flex-wrap:wrap}
+.v-bw-hero .hs-link{color:#fff!important;border-color:#fff!important}
+.v-hero-fig{margin:0}
+.v-bw-hero .v-hero-lit{position:relative!important;inset:auto;width:100%;aspect-ratio:1383/837;--rad:15vmax;border:10px solid #111;outline:1px solid #333;box-shadow:0 40px 80px -30px rgba(0,0,0,.9)}
+.v-bw-hero .v-hero-lit .v-lit-dim{filter:brightness(.18) saturate(.7)}
+.v-bw-hero .v-hero-lit .v-lit-hint{bottom:14px}
+.v-hero-fig figcaption{margin-top:14px;font-size:13px;color:#8c8c8c}.v-hero-fig figcaption i{color:#d6d6d6}
+@media (max-width:900px){.v-bw-in{grid-template-columns:1fr}.v-bw-hero{padding:100px 0 50px!important}.v-bw-hero .v-hero-lit{--rad:30vmax}}
+/* the moving gallery: on white */
+.v-moving-sec{background:#fff!important}
+.v-moving .v-fr{border-color:#000;background:#fff;box-shadow:0 18px 34px -16px rgba(0,0,0,.35)}
+/* featured artist on black, lit by the candle */
+.v-feature{background:#000;color:#fff;padding:clamp(80px,10vw,140px) 0}
+.v-feature :is(h2,p){color:#fff!important}.v-feature .v-by{color:var(--gold-l)!important}
+.v-feature .btn{background:#fff!important;color:#000!important;border-color:#fff!important}
+.v-ex-lit.v-land{aspect-ratio:1000/713}
+.v-ex-lit{border-color:#111!important;outline-color:#333!important}
+/* rooms: pure black and pure white */
+.v-exhome,.v-vr,.v-circle-home{background:#000!important}
+.v-circle-home{background-image:none!important}
+.v-wall{background:radial-gradient(ellipse 55% 60% at 50% 38%,#3a3a3a 0%,#161616 55%,#080808 100%)!important}
+.v-floor{background:linear-gradient(#1c1c1c,#0e0e0e)!important}
+.v-bench{background:linear-gradient(#3a3a3a,#222)!important}
+.v-art{box-shadow:0 0 70px rgba(255,255,255,.08),0 18px 34px -14px rgba(0,0,0,.9)!important}
+.v-lit::after{background:radial-gradient(circle calc(var(--rad) * 1.1) at var(--x) var(--y),rgba(255,214,150,.12),transparent 70%)}
+.v-cur .glow{background:radial-gradient(circle,rgba(255,225,170,.22) 0%,rgba(255,210,140,.08) 40%,transparent 70%)}
+html body .site-foot{background:#000!important}
+/* the moving gallery rows */
+.v-moving{position:relative;display:grid;gap:clamp(14px,2vh,26px);padding:clamp(30px,5vh,60px) 0;-webkit-mask:linear-gradient(90deg,transparent,#000 8%,#000 92%,transparent);mask:linear-gradient(90deg,transparent,#000 8%,#000 92%,transparent)}
+.v-row{overflow:hidden}
+.v-track{display:flex;gap:clamp(16px,2vw,30px);width:max-content;animation:vdrift 140s linear infinite}
+.v-row.r .v-track{animation-direction:reverse;animation-duration:170s}
+.v-row:nth-child(3) .v-track{animation-duration:200s}
+.v-moving:hover .v-track{animation-play-state:paused}
+@keyframes vdrift{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+.v-fr{display:block;height:clamp(110px,15vh,170px);aspect-ratio:var(--r,1);padding:7px;background:#fff;border:6px solid #000;flex:0 0 auto;transition:transform .5s ease}
+.v-fr img{width:100%;height:100%;object-fit:cover;display:block}
+.v-fr:hover{transform:translateY(-6px) scale(1.04)}
+.v-work .v-fr{height:auto;width:100%;aspect-ratio:1;border-width:7px}
+.v-work .v-fr img{object-fit:contain;background:#fff}
+@media (max-width:700px){.v-fr{height:96px;border-width:4px;padding:4px}.v-row:nth-child(3){display:none}}
+@media (prefers-reduced-motion:reduce){.v-track{animation:none}}
+html body main .do,html body main .where,html body main .fhome,html body main .avail-home{background:#fff!important}
+html body main .do :is(a,.card){background:#fff!important}
