@@ -32,3 +32,23 @@
   I.addEventListener('touchmove',enter,{passive:true});
   setTimeout(enter,fine?9000:6500);
 })();
+/* paintings in darkness: the candle (or a finger) brings them to light; linger and the whole work lights up */
+(function(){
+  var fine=matchMedia('(hover:hover) and (pointer:fine)').matches;
+  document.querySelectorAll('.v-lit').forEach(function(L){
+    var timer=null,wander=!fine||L.classList.contains('v-hero-lit'),t0=performance.now(),host=L.closest('.v-candle-hero')||L;
+    function at(cx,cy){var r=L.getBoundingClientRect();L.style.setProperty('--x',((cx-r.left)/r.width*100)+'%');L.style.setProperty('--y',((cy-r.top)/r.height*100)+'%')}
+    if(fine){
+      host.addEventListener('pointermove',function(e){wander=false;L.classList.add('touched');at(e.clientX,e.clientY);
+        if(!timer&&!L.classList.contains('v-hero-lit'))timer=setTimeout(function(){L.classList.add('full')},2600)});
+      host.addEventListener('pointerleave',function(){clearTimeout(timer);timer=null;L.classList.remove('full')});
+    }else{
+      host.addEventListener('touchstart',function(e){var t=e.touches[0];if(!t)return;wander=false;
+        if(L.classList.contains('touched')&&!L.classList.contains('v-hero-lit'))L.classList.add('full');
+        L.classList.add('touched');at(t.clientX,t.clientY)},{passive:true});
+      host.addEventListener('touchmove',function(e){var t=e.touches[0];if(t)at(t.clientX,t.clientY)},{passive:true});
+    }
+    (function drift(){if(!wander)return;var s=(performance.now()-t0)/1000;
+      L.style.setProperty('--x',(50+30*Math.sin(s*.45))+'%');L.style.setProperty('--y',(48+20*Math.sin(s*.7))+'%');requestAnimationFrame(drift)})();
+  });
+})();

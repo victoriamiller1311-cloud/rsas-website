@@ -1,48 +1,5 @@
-/* Vela Art House: light. White and warm ivory, dark ink type, gold accents; a candlestick in place of the mouse pointer (8 Dec 2026) */
+/* Vela Art House: candlelight. Warm dark and cream rooms, gold accents, art that comes to light under a candle (8 Dec 2026) */
 :root{--gold:#c9973f;--gold-l:#e9c27a;--gold-d:#8f6a28;--ink-v:#1f1a14;--text-v:#4a4036;--ivory-v:#fffdf8;--cream-v:#f7f1e6;--line-v:#e6dccb}
-html,body{background:var(--ivory-v)!important;color:var(--text-v)!important}
-/* header: white */
-.head,.head.solid,.head.open,.site-head,.site-head.solid{background:rgba(255,253,248,.96)!important;border-bottom:1px solid var(--line-v)!important;backdrop-filter:blur(8px)}
-.head :is(.mark b,.mark span,.menu a,.burger),.site-head :is(.brand .wm,.brand-sub,.nav a:not(.btn),.nav-toggle){color:var(--ink-v)!important}
-.head .burger,.site-head .nav-toggle{border-color:var(--ink-v)!important;background:transparent!important}
-.mark b,.brand .wm{letter-spacing:.32em}
-.head .menu a{border-bottom-color:var(--line-v)!important}
-.lang-b{color:var(--ink-v)!important;border-color:var(--line-v)!important}
-/* page tops: white, artwork drawn in fine ink lines, colour revealed by the candle */
-.page-hero,.a-hero2{background:var(--ivory-v)!important;color:var(--ink-v)!important}
-.page-hero :is(h1,h2,.lede,p,.crumb,.crumb span),.a-hero2 :is(h1,.lede,p){color:var(--ink-v)!important}
-.page-hero .lede,.page-hero p{color:var(--text-v)!important}
-.page-hero .crumb a{color:var(--gold-d)!important}
-.page-hero .ink.base,.page-hero .base,.g-lines .base,.ph-lines .ink.base{filter:invert(1) sepia(.35)!important;opacity:.28!important}
-.page-hero .ink.lit{filter:invert(1) sepia(.4)!important;opacity:.55!important}
-.pop-cap,.pop-cap a{color:var(--text-v)!important}
-/* home: a bright white gallery wall */
-.hero2{background:var(--ivory-v)!important}
-.hs-shade{background:linear-gradient(90deg,rgba(255,253,248,.92) 0%,rgba(255,253,248,.75) 34%,rgba(255,253,248,0) 62%)!important}
-@media (max-width:900px){.hs-shade{background:linear-gradient(180deg,rgba(255,253,248,.2) 0%,rgba(255,253,248,.55) 30%,rgba(255,253,248,.93) 55%,rgba(255,253,248,.98) 100%)!important}}
-.hs-in :is(.hs-mark,.hs-line,.hs-eye){color:var(--ink-v)!important}
-.hs-in .hs-sub{color:var(--text-v)!important}.hs-eye{color:var(--gold-d)!important}
-.hs-link{color:var(--ink-v)!important;border-color:var(--gold)!important}
-.hs-s img{filter:none!important}
-.hs-cap,.hs-dots button{color:var(--text-v)!important}
-/* every section light: ivory and cream, alternating */
-main>section,main>section.band,main>section.band:nth-of-type(even),main .gather,main .g-rev-wrap{background:var(--ivory-v)!important;color:var(--text-v)!important;background-image:radial-gradient(ellipse 60% 70% at 100% 0%,rgba(233,194,122,.12),transparent 60%)!important}
-main>section.band:nth-of-type(even){background:var(--cream-v)!important}
-main :is(h1,h2,h3,h4,.intro,dd,summary,strong,b){color:var(--ink-v)!important}
-main :is(p,li,td,th,dt,.aside,.lede,figcaption span,.cap){color:var(--text-v)!important}
-main .aw figcaption i,main .work i,main .g-txt h2,main .g-txt h3{color:var(--ink-v)!important}
-main :is(.card,.person,.table-wrap,th,td,details,dl.facts,dl.facts div,fieldset,.icard,ol.steps li,.quotes blockquote,.do-grid a){border-color:var(--line-v)!important;background-color:transparent!important}
-main .btn:not(.btn-gold):not(.gold){background:var(--ink-v)!important;color:#fff!important;border-color:var(--ink-v)!important}
-main .btn.ghost{background:transparent!important;color:var(--ink-v)!important;border-color:var(--ink-v)!important}
-main .btn:hover{background:var(--gold)!important;border-color:var(--gold)!important;color:#fff!important}
-main .g-lines .ink.colour{opacity:.5}
-main input,main textarea,main select{background:#fff!important;color:var(--ink-v)!important;border-color:var(--line-v)!important}
-/* footer: warm cream */
-.site-foot{background:var(--cream-v)!important;border-top:1px solid var(--line-v)!important;color:var(--text-v)!important}
-.site-foot :is(p,span,a,li){color:var(--text-v)!important}
-.site-foot :is(.foot-wm,.fc-h,h3,b){color:var(--ink-v)!important}
-.site-foot a:hover{color:var(--gold-d)!important}
-.foot-wm{letter-spacing:.32em}
 /* the candlestick that follows the mouse */
 @media (hover:hover) and (pointer:fine){
  html.v-candle,html.v-candle *{cursor:none!important}
@@ -61,35 +18,6 @@ main input,main textarea,main select{background:#fff!important;color:var(--ink-v
 .v-touch{position:fixed;width:180px;height:180px;margin:-90px 0 0 -90px;border-radius:50%;pointer-events:none;z-index:2147483000;background:radial-gradient(circle,rgba(255,196,96,.40),rgba(255,180,80,.12) 40%,transparent 70%);animation:vtouch .9s ease-out forwards}
 @keyframes vtouch{0%{transform:scale(.3);opacity:1}100%{transform:scale(1.2);opacity:0}}
 @media (prefers-reduced-motion:reduce){.v-cur .fl{animation:none}}
-html body main section.page-hero,html body main section.page-hero.ph,html body main section.page-hero.ph-popart,html body main .a-hero2{background:var(--ivory-v)!important;background-image:radial-gradient(ellipse 60% 70% at 80% 40%,rgba(233,194,122,.16),transparent 65%)!important}
-html body main section.page-hero :is(h1,h2){color:var(--ink-v)!important}
-html body main section.page-hero :is(p,.lede){color:var(--text-v)!important}
-html body .ph-pop .base,html body .ph-pop .lit{filter:invert(1) sepia(.3)!important}
-html body .ph-pop .base{opacity:.22!important}html body .ph-pop .lit{opacity:.35!important}
-html body .ph-pop .colour{opacity:1!important}
-html body .ph-pop{-webkit-mask-image:linear-gradient(90deg,transparent,#000 22%)!important;mask-image:linear-gradient(90deg,transparent,#000 22%)!important}
-@media (max-width:900px){html body .ph-pop{-webkit-mask-image:linear-gradient(180deg,transparent,#000 14%,#000 86%,transparent)!important;mask-image:linear-gradient(180deg,transparent,#000 14%,#000 86%,transparent)!important}}
-/* one-row header on computers */
-@media (min-width:981px){.site-head .brand .wm{font-size:30px!important}.site-head .wrap{display:flex;align-items:center;justify-content:space-between;gap:28px}.site-head .brand-row{flex:0 0 auto}.site-head .nav{margin:0!important}}
-/* the Chagall room: a lit white wall */
-html body .room .wall{background:radial-gradient(ellipse 60% 55% at var(--lx,50%) var(--ly,42%),#ffffff 0%,#f8f2e7 45%,#efe6d4 80%)!important}
-html body .room.chag :is(h2,.ct){color:var(--ink-v)!important}
-html body .room.chag :is(.cd,p){color:var(--text-v)!important}
-html body .room.chag .eyebrow,html body .room.chag .hs-eye{color:var(--gold-d)!important}
-html body .room .lines .ink{filter:invert(1) sepia(.35)!important}
-html body .room .lines .ink.base{opacity:.25!important}
-/* footer wordmark: refined, not oversized */
-html body .site-foot .foot-wm{font-size:clamp(44px,6vw,76px)!important;font-weight:400!important;letter-spacing:.32em!important;line-height:1!important}
-/* phone menus: light panels */
-@media (max-width:980px){html body .head .menu,html body .head.open .menu,html body .site-head .nav,html body .site-head.open .nav,html body .site-head .nav.open{background:#fffdf8!important;border-color:var(--line-v)!important}
-html body .head .menu a,html body .site-head .nav a:not(.btn){color:var(--ink-v)!important;border-bottom-color:var(--line-v)!important}
-html body .head .menu a:last-child{color:var(--ink-v)!important}
-html body .lang-m{background:#fffdf8!important;color:var(--ink-v)!important;border-color:var(--line-v)!important}
-html body .lang-m button,html body .lang-m p{color:var(--ink-v)!important}}
-/* gold words readable on white */
-.gold-text{background:linear-gradient(100deg,#9c7126 0%,#c9973f 35%,#8f6a28 65%,#b98a35 100%)!important;background-size:200% 100%!important;-webkit-background-clip:text!important;background-clip:text!important}
-html body header.site-head,html body header.site-head[class]{background:rgba(255,253,248,.97)!important}
-html body header.site-head .nav-toggle{color:var(--ink-v)!important;border-color:var(--ink-v)!important;background:transparent!important}
 /* the accent over the E: a single gold brushstroke, like the flourish in Dalí's signature */
 .v-e{position:relative;display:inline;font:inherit;color:inherit;letter-spacing:inherit;border:0;padding:0;margin:0}
 .v-e::before{content:"";position:absolute;left:.12em;top:-.13em;width:.44em;height:.075em;min-height:2px;border-radius:50% 40% 60% 30%/60% 50% 50% 40%;background:linear-gradient(100deg,#9c7126 0%,#f3d48c 45%,#c9973f 75%,#8f6a28 100%);transform:rotate(-22deg);transform-origin:0 50%;box-shadow:0 0 6px rgba(201,151,63,.35)}
@@ -103,46 +31,6 @@ html body .mark span,html body .brand-sub{color:#e9c27a!important}
 @media (max-width:980px){html body .head .menu a,html body header.site-head .nav a:not(.btn){color:var(--ink-v)!important}}
 
 /* ===== stage 2: a house, not a service ===== */
-/* the candle entrance */
-.v-intro{position:fixed;inset:0;z-index:2147482000;background:#050403;display:grid;place-items:center;overflow:hidden;transition:background 1.6s ease,opacity 1.4s ease 1s,visibility 0s linear 2.4s}
-.v-intro-art{position:absolute;inset:-4%;background-size:cover;background-position:center;-webkit-mask:radial-gradient(circle 15vmax at var(--ix,50%) var(--iy,50%),#000 0%,rgba(0,0,0,.6) 40%,transparent 72%);mask:radial-gradient(circle 15vmax at var(--ix,50%) var(--iy,50%),#000 0%,rgba(0,0,0,.6) 40%,transparent 72%);transition:-webkit-mask-size 1.6s ease,mask-size 1.6s ease,filter 1.6s ease}
-.v-intro-words{position:relative;text-align:center;pointer-events:none;color:#fff;text-shadow:0 2px 24px rgba(0,0,0,.85)}
-.v-intro-mark{margin:0;font:400 clamp(54px,9vw,128px)/1 var(--serif,'Cormorant Garamond',serif);letter-spacing:.34em;padding-left:.34em;opacity:0;animation:vin 2.2s .6s ease forwards}
-.v-intro-line{margin:.6em 0 0;font:italic 300 clamp(20px,2.4vw,32px)/1.2 var(--serif,'Cormorant Garamond',serif);letter-spacing:.04em;opacity:0;animation:vin 2s 1.8s ease forwards}
-@keyframes vin{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:none}}
-.v-intro-skip{position:absolute;bottom:clamp(28px,6vh,60px);left:50%;transform:translateX(-50%);background:transparent;border:1px solid rgba(233,194,122,.7);color:#f6e7c6;font:500 13px/1 var(--sans,'Manrope',sans-serif);letter-spacing:.28em;text-transform:uppercase;padding:14px 34px;opacity:0;animation:vin 1.4s 2.8s ease forwards}
-.v-intro.lit{background:#fffdf8}
-.v-intro.lit .v-intro-art{-webkit-mask:none;mask:none;filter:brightness(1.4) saturate(.6);opacity:0;transition:opacity 1.4s ease}
-.v-intro.gone{opacity:0;visibility:hidden;pointer-events:none}
-html.v-no-intro .v-intro{display:none}
-/* home: words, then a slowly moving gallery */
-.v-hero{position:relative;min-height:100svh;display:flex;flex-direction:column;justify-content:flex-end;padding-top:120px;background:#fffdf8;overflow:hidden}
-.v-hero-txt{position:relative;z-index:2;text-align:center;margin-bottom:clamp(26px,5vh,56px)}
-.v-hero-txt .hs-eye{color:var(--gold-d)!important;letter-spacing:.22em;text-transform:uppercase;font:500 12px/1.4 var(--sans,'Manrope',sans-serif)}
-.v-h1{margin:.3em 0 .25em;font:300 clamp(46px,7.4vw,118px)/1 var(--serif,'Cormorant Garamond',serif);color:var(--ink-v);letter-spacing:-.01em}
-.v-h1 em{font-style:italic;background:linear-gradient(100deg,#9c7126 0%,#d7a54c 40%,#8f6a28 70%,#c9973f 100%);-webkit-background-clip:text;background-clip:text;color:transparent}
-.v-sub{max-width:36em;margin:0 auto 28px;font-size:17px;color:var(--text-v)}
-.v-hero-txt .hs-btns{justify-content:center;display:flex;gap:26px;align-items:center;flex-wrap:wrap}
-.v-moving{position:relative;display:grid;gap:clamp(14px,2vh,26px);padding-bottom:clamp(30px,6vh,70px);-webkit-mask:linear-gradient(90deg,transparent,#000 8%,#000 92%,transparent);mask:linear-gradient(90deg,transparent,#000 8%,#000 92%,transparent)}
-.v-row{overflow:hidden}
-.v-track{display:flex;gap:clamp(16px,2vw,30px);width:max-content;animation:vdrift 90s linear infinite}
-.v-row.r .v-track{animation-direction:reverse;animation-duration:110s}
-.v-row:nth-child(3) .v-track{animation-duration:130s}
-.v-moving:hover .v-track{animation-play-state:paused}
-@keyframes vdrift{from{transform:translateX(0)}to{transform:translateX(-50%)}}
-.v-fr{display:block;height:clamp(110px,15vh,170px);aspect-ratio:var(--r,1);padding:7px;background:#fff;border:6px solid #1f1a14;box-shadow:0 14px 30px -12px rgba(60,40,10,.35);flex:0 0 auto;transition:transform .5s ease}
-.v-fr img{width:100%;height:100%;object-fit:cover;display:block}
-.v-fr:hover{transform:translateY(-6px) scale(1.04)}
-@media (max-width:700px){.v-fr{height:96px;border-width:4px;padding:4px}.v-row:nth-child(3){display:none}.v-hero{padding-top:110px}.v-sub{font-size:16px}}
-@media (prefers-reduced-motion:reduce){.v-track{animation:none}}
-/* one painting, the full width of the screen */
-.v-feature a{position:relative;display:block;height:min(92vh,980px);overflow:hidden;background:#1f1a14}
-.v-feat-img{width:100%;height:100%;object-fit:cover;transform:scale(1.06);transition:transform 6s ease}
-.v-feature a:hover .v-feat-img{transform:scale(1)}
-.v-feat-cap{position:absolute;left:clamp(20px,5vw,70px);bottom:clamp(20px,5vh,56px);display:grid;gap:4px;padding:18px 24px;background:rgba(255,253,248,.92);color:var(--ink-v)}
-.v-feat-cap b{font:500 12px/1.4 var(--sans,'Manrope',sans-serif);letter-spacing:.22em;text-transform:uppercase;color:var(--gold-d)}
-.v-feat-cap i{font:italic 400 clamp(24px,2.6vw,36px)/1.1 var(--serif,'Cormorant Garamond',serif)}
-.v-feat-cap small{font-size:13px;color:var(--text-v)}
 /* exhibitions */
 .v-ex-lead{display:grid;grid-template-columns:1.15fr 1fr;gap:clamp(30px,5vw,80px);align-items:center;margin-bottom:clamp(40px,6vw,80px)}
 .v-ex-lead.v-rev{grid-template-columns:1fr 1.15fr}.v-ex-lead.v-rev>img{order:2}
@@ -155,7 +43,7 @@ html.v-no-intro .v-intro{display:none}
 .v-work .v-fr img{object-fit:contain;background:#fff}
 .v-work figcaption{margin-top:12px;display:grid;gap:3px}.v-work figcaption i{font:italic 400 20px/1.2 var(--serif,'Cormorant Garamond',serif);color:var(--ink-v)}
 .v-work figcaption span{font-size:13px}
-.v-exhome{padding:clamp(80px,10vw,140px) 0;background:#fffdf8}
+
 .v-note{text-align:center}.v-note .wrap{max-width:760px}.v-note .btn-row{justify-content:center}
 @media (max-width:860px){.v-ex-lead,.v-ex-lead.v-rev{grid-template-columns:1fr}.v-ex-lead.v-rev>img{order:0}}
 /* advisory doors */
@@ -167,7 +55,7 @@ html.v-no-intro .v-intro{display:none}
 .v-door .go{display:inline-block;margin:0 22px 24px;color:var(--gold-d)!important;border-bottom:1px solid var(--gold);font-size:14px}
 @media (max-width:980px){.v-doors{grid-template-columns:1fr 1fr}}@media (max-width:560px){.v-doors{grid-template-columns:1fr}}
 /* viewing room: true size on a wall */
-.v-vr{padding:clamp(40px,6vw,90px) 0;border-top:1px solid var(--line-v);background:#fffdf8}
+.v-vr{padding:clamp(40px,6vw,90px) 0}
 .v-wall{position:relative;width:100%;max-width:1100px;margin:0 auto;background:radial-gradient(ellipse 70% 60% at 50% 30%,#ffffff,#f3ece0 70%,#e9dfcd);overflow:hidden;box-shadow:inset 0 -2px 0 #d8ccb6}
 .v-art{position:absolute;box-shadow:0 18px 34px -14px rgba(50,35,15,.5),0 2px 4px rgba(50,35,15,.2)}
 .v-art img{width:100%;height:100%;object-fit:fill;display:block}
@@ -191,3 +79,73 @@ html.v-no-intro .v-intro{display:none}
 .v-circle-home .btn{background:transparent!important;border:1px solid var(--gold)!important;color:#fbf3e2!important}
 .v-cards .card h3{font:italic 400 28px/1.1 var(--serif,'Cormorant Garamond',serif)}
 .v-intro-mark .v-e::before{top:.16em;left:.1em;width:.38em;height:.035em}
+
+/* ===== candlelight (8 Dec 2026, evening) ===== */
+:root{--night:#0b0907;--wax:#f6ecd8}
+/* a painting in darkness, found by candlelight */
+.v-lit{position:relative;overflow:hidden;background:var(--night);--x:50%;--y:50%;--rad:16vmax;isolation:isolate;touch-action:manipulation}
+.v-lit-dim,.v-lit-glow{position:absolute;inset:0;background-position:center;background-size:cover;background-repeat:no-repeat}
+.v-lit-dim{filter:brightness(.2) saturate(.75);transition:filter 1.6s ease}
+.v-lit-glow{filter:brightness(1.25) saturate(1.12);-webkit-mask:radial-gradient(circle var(--rad) at var(--x) var(--y),#000 0%,rgba(0,0,0,.85) 35%,rgba(0,0,0,.35) 62%,transparent 80%);mask:radial-gradient(circle var(--rad) at var(--x) var(--y),#000 0%,rgba(0,0,0,.85) 35%,rgba(0,0,0,.35) 62%,transparent 80%);transition:-webkit-mask-size 1.2s,mask-size 1.2s}
+.v-lit::after{content:"";position:absolute;inset:0;pointer-events:none;background:radial-gradient(circle calc(var(--rad) * 1.1) at var(--x) var(--y),rgba(255,190,90,.16),transparent 70%);mix-blend-mode:screen}
+.v-lit.full .v-lit-dim{filter:brightness(1) saturate(1)}
+.v-lit.full .v-lit-glow{opacity:0;transition:opacity 1.6s}
+.v-lit.full::after{opacity:0;transition:opacity 1.6s}
+.v-lit-hint{position:absolute;left:50%;bottom:18px;transform:translateX(-50%);margin:0;font:italic 400 15px/1 var(--serif,'Cormorant Garamond',serif);color:rgba(246,236,216,.7);letter-spacing:.04em;pointer-events:none;transition:opacity .8s;white-space:nowrap}
+.v-lit.full .v-lit-hint,.v-lit.touched .v-lit-hint{opacity:0}
+/* home: the candlelit room */
+.v-candle-hero{position:relative;min-height:100svh;display:grid;place-items:center;background:var(--night)!important;overflow:hidden;padding:0!important}
+.v-hero-lit{position:absolute!important;inset:0;--rad:30vmax}
+.v-hero-lit .v-lit-dim{filter:brightness(.14) saturate(.7)}
+.v-hero-lit .v-lit-hint{bottom:clamp(70px,11vh,110px)}
+.v-hero-txt{position:relative;z-index:2;text-align:center;pointer-events:none;color:#fff;text-shadow:0 2px 30px rgba(0,0,0,.9)}
+.v-hero-txt a{pointer-events:auto}
+.v-hero-mark{margin:0;font:400 clamp(64px,11vw,170px)/1 var(--serif,'Cormorant Garamond',serif);letter-spacing:.34em;padding-left:.34em;color:#fff}
+.v-hero-mark .v-e::before{top:.16em;left:.1em;width:.38em;height:.035em}
+.v-hero-sub2{margin:.5em 0 0;font:500 12px/1 var(--sans,'Manrope',sans-serif);letter-spacing:.5em;padding-left:.5em;text-transform:uppercase;color:var(--gold-l)}
+.v-candle-hero .v-h1{margin:.9em 0 1.1em;font:italic 300 clamp(26px,3vw,42px)/1.2 var(--serif,'Cormorant Garamond',serif);color:#f6ecd8;letter-spacing:.02em}
+.v-candle-hero .v-h1 em{font-style:italic;background:none;-webkit-background-clip:initial;background-clip:initial;color:var(--gold-l)}
+.v-candle-hero .hs-btns{display:flex;gap:26px;justify-content:center;align-items:center;flex-wrap:wrap}
+.v-candle-hero .hs-link{color:#f6ecd8!important;border-color:var(--gold)!important}
+.v-hero-cap{position:absolute;right:clamp(16px,3vw,40px);bottom:18px;z-index:2;margin:0;font-size:12px;color:rgba(246,236,216,.55)}
+@media (max-width:700px){.v-hero-lit{--rad:48vmax}.v-hero-mark{letter-spacing:.24em;padding-left:.24em}}
+/* the moving gallery, on a candlelit wall */
+.v-moving-sec{background:radial-gradient(ellipse 70% 90% at 50% 0%,#2a2016,var(--night) 75%)!important;padding:clamp(40px,6vh,70px) 0 clamp(30px,5vh,60px)}
+.v-moving{display:grid;gap:clamp(14px,2vh,26px);-webkit-mask:linear-gradient(90deg,transparent,#000 8%,#000 92%,transparent);mask:linear-gradient(90deg,transparent,#000 8%,#000 92%,transparent)}
+.v-moving .v-fr{border-color:#0b0907;background:#f6ecd8;box-shadow:0 18px 34px -14px rgba(0,0,0,.8),0 0 0 1px rgba(201,151,63,.35)}
+/* the full-width candlelit painting */
+.v-feature{position:relative}
+.v-feat-lit{height:min(92vh,960px);--rad:20vmax}
+.v-feature .v-feat-cap{position:absolute;left:clamp(20px,5vw,70px);bottom:clamp(20px,5vh,56px);z-index:3;display:grid;gap:4px;padding:18px 24px;background:rgba(11,9,7,.72);border:1px solid rgba(201,151,63,.45);color:#f6ecd8;text-decoration:none}
+.v-feature .v-feat-cap b{font:500 12px/1.4 var(--sans,'Manrope',sans-serif);letter-spacing:.22em;text-transform:uppercase;color:var(--gold-l)}
+.v-feature .v-feat-cap i{font:italic 400 clamp(24px,2.6vw,36px)/1.1 var(--serif,'Cormorant Garamond',serif)}
+.v-feature .v-feat-cap small{font-size:13px;color:rgba(246,236,216,.75)}
+/* exhibitions and home exhibition: candlelit lead works */
+.v-ex-lit{aspect-ratio:3/4;width:100%;max-height:80vh;border:10px solid #0b0907;outline:1px solid rgba(201,151,63,.5);outline-offset:-14px;box-shadow:0 30px 60px -28px rgba(0,0,0,.7)}
+.v-ex-lit.v-wide{aspect-ratio:305/198}
+.v-ex-lit .v-lit-dim,.v-ex-lit .v-lit-glow{background-size:contain;background-color:var(--night)}
+.v-ex-lead.v-rev>.v-ex-lit{order:2}
+@media (max-width:860px){.v-ex-lead.v-rev>.v-ex-lit{order:0}}
+.v-exhome{padding:clamp(80px,10vw,140px) 0;background:var(--night)!important;color:#f6ecd8}
+.v-exhome :is(h2,p){color:#f6ecd8!important}.v-exhome .v-by{color:var(--gold-l)!important}
+.v-exhome .btn{background:transparent!important;border:1px solid var(--gold)!important;color:#f6ecd8!important}
+/* type on the new pages follows each room's colour */
+.v-ex-lead h2,.v-vr-cap h2,.v-door h3,.v-cards .card h3,.v-work figcaption i{color:inherit}
+.v-letter-txt p{color:inherit!important}
+.v-sign{color:inherit!important}
+.v-door{background:transparent!important;border-color:rgba(201,151,63,.35)!important}
+/* viewing room: a candlelit wall */
+.v-vr{background:var(--night)!important;color:#f6ecd8;border-top:1px solid rgba(201,151,63,.2)}
+.v-vr .v-vr-cap :is(h2,p){color:#f6ecd8!important}
+.v-wall{background:radial-gradient(ellipse 55% 60% at 50% 38%,#4a3b2a 0%,#241b12 55%,#120d09 100%)!important;box-shadow:none!important}
+.v-floor{background:linear-gradient(#2b2015,#1a130d)!important}
+.v-bench{background:linear-gradient(#5a4632,#3c2e20)!important}
+.v-art{box-shadow:0 0 60px rgba(255,190,90,.18),0 18px 34px -14px rgba(0,0,0,.8)!important}
+/* VÉLA set close together, as Victoria prefers */
+html body .mark b,html body .brand .wm,html body .site-foot .foot-wm,.v-hero-mark{letter-spacing:.04em!important;padding-left:0!important}
+html body .mark b,html body .brand .wm{font-weight:600!important}
+.v-e::before{left:.1em!important;width:.42em!important}
+.v-hero-mark{font-weight:500!important}
+.v-hero-mark .v-e::before{top:.13em!important;left:.12em!important;width:.36em!important}
+.v-hero-txt::before{content:"";position:absolute;left:50%;top:50%;width:min(130%,900px);height:150%;transform:translate(-50%,-50%);z-index:-1;background:radial-gradient(ellipse at center,rgba(11,9,7,.78) 0%,rgba(11,9,7,.45) 45%,transparent 72%);pointer-events:none}
+@media (max-width:700px){.v-hero-lit{--rad:38vmax}}
