@@ -81,12 +81,23 @@ html body .room .lines .ink.base{opacity:.25!important}
 /* footer wordmark: refined, not oversized */
 html body .site-foot .foot-wm{font-size:clamp(44px,6vw,76px)!important;font-weight:400!important;letter-spacing:.32em!important;line-height:1!important}
 /* phone menus: light panels */
-html body .head .menu,html body .head.open .menu,html body .site-head .nav,html body .site-head.open .nav,html body .site-head .nav.open{background:#fffdf8!important;border-color:var(--line-v)!important}
+@media (max-width:980px){html body .head .menu,html body .head.open .menu,html body .site-head .nav,html body .site-head.open .nav,html body .site-head .nav.open{background:#fffdf8!important;border-color:var(--line-v)!important}
 html body .head .menu a,html body .site-head .nav a:not(.btn){color:var(--ink-v)!important;border-bottom-color:var(--line-v)!important}
 html body .head .menu a:last-child{color:var(--ink-v)!important}
 html body .lang-m{background:#fffdf8!important;color:var(--ink-v)!important;border-color:var(--line-v)!important}
-html body .lang-m button,html body .lang-m p{color:var(--ink-v)!important}
+html body .lang-m button,html body .lang-m p{color:var(--ink-v)!important}}
 /* gold words readable on white */
 .gold-text{background:linear-gradient(100deg,#9c7126 0%,#c9973f 35%,#8f6a28 65%,#b98a35 100%)!important;background-size:200% 100%!important;-webkit-background-clip:text!important;background-clip:text!important}
 html body header.site-head,html body header.site-head[class]{background:rgba(255,253,248,.97)!important}
 html body header.site-head .nav-toggle{color:var(--ink-v)!important;border-color:var(--ink-v)!important;background:transparent!important}
+/* the accent over the E: a single gold brushstroke, like the flourish in Dalí's signature */
+.v-e{position:relative;display:inline;font:inherit;color:inherit;letter-spacing:inherit;border:0;padding:0;margin:0}
+.v-e::before{content:"";position:absolute;left:.12em;top:-.13em;width:.44em;height:.075em;min-height:2px;border-radius:50% 40% 60% 30%/60% 50% 50% 40%;background:linear-gradient(100deg,#9c7126 0%,#f3d48c 45%,#c9973f 75%,#8f6a28 100%);transform:rotate(-22deg);transform-origin:0 50%;box-shadow:0 0 6px rgba(201,151,63,.35)}
+.hs-mark .v-e::before{top:.53em;left:.13em;width:.24em;height:.028em}
+/* black top bar with gold detail */
+html body .head,html body .head.solid,html body .head.open,html body header.site-head,html body header.site-head[class]{background:rgba(12,10,8,.97)!important;border-bottom:1px solid transparent!important;border-image:linear-gradient(90deg,transparent,#8f6a28 15%,#f3d48c 50%,#8f6a28 85%,transparent) 1!important}
+html body .head :is(.mark b,.mark span,.menu a,.burger),html body header.site-head :is(.brand .wm,.brand-sub,.nav a:not(.btn),.nav-toggle){color:#f7f1e6!important}
+html body .head .burger,html body header.site-head .nav-toggle{border-color:#c9973f!important;color:#f7f1e6!important}
+html body .lang-b{color:#f7f1e6!important;border-color:rgba(201,151,63,.5)!important}
+html body .mark span,html body .brand-sub{color:#e9c27a!important}
+@media (max-width:980px){html body .head .menu a,html body header.site-head .nav a:not(.btn){color:var(--ink-v)!important}}
