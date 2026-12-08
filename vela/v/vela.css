@@ -212,3 +212,16 @@ html body .site-foot{background:#000!important}
 @media (prefers-reduced-motion:reduce){.v-track{animation:none}}
 html body main .do,html body main .where,html body main .fhome,html body main .avail-home{background:#fff!important}
 html body main .do :is(a,.card){background:#fff!important}
+/* the candle entrance (Victoria's favourite): darkness, the serif VÉLA, a painting found by candlelight */
+.v-intro{position:fixed;inset:0;z-index:2147482000;background:#000;display:grid;place-items:center;overflow:hidden;transition:background 1.6s ease,opacity 1.4s ease 1s,visibility 0s linear 2.4s}
+.v-intro-art{position:absolute;inset:-4%;background-size:cover;background-position:center;filter:brightness(1.3) saturate(1.15);-webkit-mask:radial-gradient(circle 24vmax at var(--ix,50%) var(--iy,50%),#000 0%,rgba(0,0,0,.75) 40%,transparent 72%);mask:radial-gradient(circle 24vmax at var(--ix,50%) var(--iy,50%),#000 0%,rgba(0,0,0,.75) 40%,transparent 72%)}
+.v-intro-words{position:relative;text-align:center;pointer-events:none;color:#fff;text-shadow:0 2px 24px rgba(0,0,0,.85)}
+.v-intro-mark{margin:0;font:400 clamp(58px,10vw,140px)/1 var(--serif,'Cormorant Garamond',serif)!important;letter-spacing:.34em!important;padding-left:.34em;text-transform:uppercase;opacity:0;animation:vin 2.2s .5s ease forwards}
+.v-intro-mark .v-e::before{top:.16em!important;left:.1em!important;width:.38em!important;height:.035em}
+.v-intro-line{margin:.6em 0 0;font:italic 300 clamp(20px,2.4vw,32px)/1.2 var(--serif,'Cormorant Garamond',serif);letter-spacing:.04em;opacity:0;animation:vin 2s 1.6s ease forwards}
+@keyframes vin{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:none}}
+.v-intro-skip{position:absolute;bottom:clamp(28px,7vh,70px);left:0;right:0;margin:0 auto;width:max-content;background:transparent;border:1px solid rgba(233,194,122,.75);color:#f6e7c6;font:500 13px/1 var(--sans,'Manrope',sans-serif);letter-spacing:.3em;text-transform:uppercase;padding:15px 38px;opacity:0;animation:vin 1.4s 2.6s ease forwards;cursor:pointer}
+.v-intro.lit{background:#000}
+.v-intro.lit .v-intro-art{-webkit-mask:none;mask:none;opacity:0;transition:opacity 1.4s ease}
+.v-intro.gone{opacity:0;visibility:hidden;pointer-events:none}
+@media (max-width:700px){.v-intro-art{-webkit-mask-size:auto;background-size:auto 100%}.v-intro-mark{letter-spacing:.2em!important;padding-left:.2em}}
