@@ -15,3 +15,20 @@
     addEventListener('touchstart',function(e){var t=e.touches[0];if(!t)return;var g=document.createElement('span');g.className='v-touch';g.style.left=t.clientX+'px';g.style.top=t.clientY+'px';document.body.appendChild(g);setTimeout(function(){g.remove()},950)},{passive:true});
   }
 })();
+/* the candle entrance: darkness, a painting found by candlelight, then the lights come up (once per visit) */
+(function(){
+  var I=document.getElementById('v-intro');if(!I)return;
+  var seen=false;try{seen=sessionStorage.getItem('vela_in')==='1'}catch(e){}
+  if(seen||matchMedia('(prefers-reduced-motion: reduce)').matches){I.remove();return}
+  document.documentElement.style.overflow='hidden';
+  var fine=matchMedia('(hover:hover) and (pointer:fine)').matches,t0=performance.now(),done=false;
+  function at(x,y){I.style.setProperty('--ix',x+'%');I.style.setProperty('--iy',y+'%')}
+  if(fine){I.addEventListener('pointermove',function(e){at(e.clientX/innerWidth*100,e.clientY/innerHeight*100)});at(50,58)}
+  (function wander(){if(done)return;var t=(performance.now()-t0)/1000;if(!fine)at(50+32*Math.sin(t*.7),52+22*Math.sin(t*1.1));requestAnimationFrame(wander)})();
+  function enter(){if(done)return;done=true;try{sessionStorage.setItem('vela_in','1')}catch(e){}
+    I.classList.add('lit');setTimeout(function(){I.classList.add('gone');document.documentElement.style.overflow=''},900);setTimeout(function(){I.remove()},2600)}
+  I.querySelector('.v-intro-skip').addEventListener('click',enter);
+  addEventListener('wheel',enter,{once:true,passive:true});addEventListener('keydown',enter,{once:true});
+  I.addEventListener('touchmove',enter,{passive:true});
+  setTimeout(enter,fine?9000:6500);
+})();

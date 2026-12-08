@@ -22,7 +22,7 @@
     'insights':['insights','Holly Mingo','artist-holly-mingo.html'],'about':['about','Rich Simmons','artist-rich-simmons.html'],
     'contact':['contact','Rich Simmons','artist-rich-simmons.html'],'why-contemporary-art':['why','Holly Mingo','artist-holly-mingo.html'],
     'how-we-select-emerging-artists':['select','Holly Mingo','artist-holly-mingo.html'],'collecting-emerging-art':['collecting','Philippe de Kraan','artist-philippe-de-kraan.html'],
-    'testimonials':['testimonials','Rich Simmons','artist-rich-simmons.html']};
+    'exhibitions':['research','Vincent van Gogh, Sunflowers',''],'advisory':['insights','Holly Mingo','artist-holly-mingo.html'],'circle':['why','Holly Mingo','artist-holly-mingo.html'],'testimonials':['testimonials','Rich Simmons','artist-rich-simmons.html']};
   var m=MAP[p];if(!m)return;
   var M=document.createElement('div');M.className='ph-pop';M.setAttribute('aria-hidden','true');
   M.style.setProperty('--pl','url(../../assets/lines/pop-'+m[0]+'-lines.png?v=4)');M.style.setProperty('--pc','url(../../assets/lines/pop-'+m[0]+'.jpg?v=4)');
@@ -158,7 +158,7 @@
     if(c==='ar')document.documentElement.classList.add('rtl');
     /* Our own checked translations first (key pages and the footer); Google only for what is left on other pages */
     var pg=(location.pathname.split('/').pop()||'index.html').replace(/\.html$/,'')||'index';
-    var FULL={index:1,about:1,buying:1,selling:1,'current-works':1,contact:1};
+    var FULL={about:1,buying:1,selling:1,'current-works':1,contact:1};
     function google(){if(FULL[pg])return;
       window.gtInit=function(){new google.translate.TranslateElement({pageLanguage:'en',includedLanguages:'en,es,fr,de,it,ar,zh-CN',autoDisplay:false},'gt-el')};
       var s=document.createElement('script');s.src='https://translate.google.com/translate_a/element.js?cb=gtInit';s.async=true;document.body.appendChild(s)}
