@@ -1,6 +1,2 @@
 User-agent: *
 Allow: /
-Disallow: /vela/
-Disallow: /gate.html
-
-Sitemap: https://www.rsasltd.com/sitemap.xml
